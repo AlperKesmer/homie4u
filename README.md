@@ -20,4 +20,4 @@ An app for people who share a flat. It keeps chores, shopping and shared costs i
 
 ## Code
 
-The app is not out yet, so the source code is private. I am happy to show it in an interview.
+The app is not out yet, so the source code is private.
